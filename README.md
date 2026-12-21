@@ -124,14 +124,16 @@ I'm a Computer Science and Engineering student passionate about software develop
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AFIA-REFAL&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+ <img src="https://github-readme-stats.vercel.app/api?username=AFIA-REFAL&show_icons=true&theme=tokyonight&hide_border=true&custom_title=Afia%20Refal%27s%20GitHub%20Stats" height="180" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AFIA-REFAL&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AFIA-REFAL&theme=tokyonight&hide_border=true" />
 </p>
+
 ---
+
 ## 🤝 Connect With Me
 
 <p align="center">
@@ -145,6 +147,7 @@ I'm a Computer Science and Engineering student passionate about software develop
 <p align="center">
   📧 syedaafiarefal@gmail.com
 </p>
+
 ---
 
 ⭐ Always learning, building, and improving as a software developer!
