@@ -121,15 +121,34 @@ I'm a Computer Science and Engineering student passionate about software develop
 
 ---
 
+
+
+
 ## 📊 GitHub Statistics
 
 <p align="center">
- <img src="https://github-readme-stats.vercel.app/api?username=AFIA-REFAL&show_icons=true&theme=tokyonight&hide_border=true&custom_title=Afia%20Refal%27s%20GitHub%20Stats" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AFIA-REFAL&show_icons=true&theme=tokyonight&hide_border=true&custom_title=Afia%20Refal%27s%20GitHub%20Stats" height="180" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AFIA-REFAL&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AFIA-REFAL&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AFIA-REFAL&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
+
+---
+
+## 📋 GitHub Profile Summary
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AFIA-REFAL&theme=tokyonight" width="100%" />
 </p>
 
 ---
@@ -151,3 +170,6 @@ I'm a Computer Science and Engineering student passionate about software develop
 ---
 
 ⭐ Always learning, building, and improving as a software developer!
+
+
+
