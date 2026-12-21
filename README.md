@@ -140,8 +140,9 @@ I'm a Computer Science and Engineering student passionate about software develop
 
 ## 📈 Contribution Activity
 
-![Afia's Contribution Activity](https://gitshine.com/graph?username=AFIA-REFAL&theme=tokyo-night&hide_border=true&area=true)
-
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AFIA-REFAL&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
 
 ---
 
