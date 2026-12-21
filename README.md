@@ -108,9 +108,9 @@ I'm a Computer Science and Engineering student passionate about software develop
 
 ## 💻 Coding Profiles
 
-- [LeetCode](ADD_YOUR_LEETCODE_URL)
-- [CodeChef](ADD_YOUR_CODECHEF_URL)
-- [Codeforces](ADD_YOUR_CODEFORCES_URL)
+- [LeetCode](https://leetcode.com/u/AFIAREFAL/)
+- [CodeChef](https://www.codechef.com/users/tight_grape_26)
+- [Codeforces](https://codeforces.com/profile/AFIAREFAL)
 
 ---
 
