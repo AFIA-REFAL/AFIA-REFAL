@@ -123,18 +123,27 @@ I'm a Computer Science and Engineering student passionate about software develop
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AFIA-REFAL&show_icons=true&theme=github_dark)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AFIA-REFAL&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AFIA-REFAL&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AFIA-REFAL&layout=compact&theme=github_dark)
-
----
-
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AFIA-REFAL&theme=tokyonight&hide_border=true" />
+</p>
 ## 🤝 Connect With Me
 
-- **GitHub:** [AFIA-REFAL](https://github.com/AFIA-REFAL)
-- **LinkedIn:** https://www.linkedin.com/in/afia-refal-577107334/
-- **Email:** syedaafiarefal@gmail.com
+<p align="center">
+  <a href="https://github.com/AFIA-REFAL">GitHub</a> |
+  <a href="https://www.linkedin.com/in/afia-refal-577107334/">LinkedIn</a> |
+  <a href="https://leetcode.com/u/AFIAREFAL/">LeetCode</a> |
+  <a href="https://www.codechef.com/users/tight_grape_26">CodeChef</a> |
+  <a href="https://codeforces.com/profile/AFIAREFAL">Codeforces</a>
+</p>
 
+<p align="center">
+  📧 syedaafiarefal@gmail.com
+</p>
 ---
 
 ⭐ Always learning, building, and improving as a software developer!
