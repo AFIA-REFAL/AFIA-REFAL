@@ -131,6 +131,7 @@ I'm a Computer Science and Engineering student passionate about software develop
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AFIA-REFAL&theme=tokyonight&hide_border=true" />
 </p>
+---
 ## 🤝 Connect With Me
 
 <p align="center">
