@@ -139,7 +139,7 @@ I'm a Computer Science and Engineering student passionate about software develop
 
 ## 📈 Contribution Activity
 
-![Afia's Contribution Activity](https://gitshine.com/graph?username=AFIA-REFAL&theme=tokyo-night&hide_border=true&area=true)
+![Afia's Contribution Activity](https://gitshine.com/graph?username=AFIA-REFAL&theme=tokyo-night&hide_border=true&area=true&v=2)
 
 ---
 
